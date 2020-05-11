@@ -10,6 +10,34 @@
 Cada vez es más común ver algoritmos de aprendizaje automático con la capacidad de predecir, clasificar y recomendar elementos(Machine Learning), basadas en la información previamente aprendida por el algoritmo, un ejemplo de esto; Las recomendaciones que nos da Netflix, Mercado libre en ocasiones a través de anuncios, recopilando información de ti. Existen diversos de algoritmos de como realizar un recabado de información en nuestro caso se explicará mediante Gradient-boosted tree classifier.
 
 #  Gradient-Boosted Trees (GBTs)
+Es una técnica de aprendizaje automático utilizada para el análisis de regresión y para problemas de clasificación estadística, que produce un modelo predictivo en forma de un conjunto de modelos de predicción débiles, normalmente árboles de decisión. GBT construye árboles de uno en uno, donde cada árbol nuevo ayuda a corregir los errores cometidos por un árbol previamente entrenado.
+
+
+# Objetivo
+Se utiliza para MODELOS DE PREDICCIÓN cuyo objetivo es “ MEJORAR el rendimiento sobre un algoritmo BASE con esquemas de regularización, amplificando la menor cantidad de errores en un modelo establecido como se muestra en la siguiente imagen.
+
+# Ventajas
+Dado que los árboles mejorados se derivan de la optimización de una función objetiva, básicamente GBM se puede utilizar para resolver casi todas las funciones objetivas que podemos escribir en gradiente.
+Realiza la optimización en el espacio de funciones (en lugar de en el espacio de parámetros), lo que facilita en gran medida el uso de funciones de pérdida personalizadas.
+Potencia predictiva demasiado alta.
+
+
+#Desventajas
+Los GBM son más sensibles al sobreajuste si los datos son ruidosos.
+El entrenamiento suele tardar más debido al hecho de que los árboles se construyen secuencialmente.
+Los GBM son más difíciles de ajustar qué RF. Generalmente hay tres parámetros: número de árboles, profundidad de árbol y tasa de aprendizaje, y cada árbol construido es generalmente poco profundo.
+
+#Funcionamiento
+Forma iterativamente una secuencia de árboles de decisión.
+En cada iteración, el algoritmo usa el conjunto actual para predecir la etiqueta de cada instancia de formación y luego compara la predicción con la etiqueta verdadera.
+
+#Ejemplo
+Entrenando a un grupo de modelos individuales de forma secuencial. Cada modelo individual aprende de los errores cometidos por el modelo anterior.
+
+# Video Explicativo
+Gradient Boost Part 1: Regression Main Ideas | Stat Quest
+
+https://youtu.be/3CC4N4z3GJc 
 
 
 # Código
